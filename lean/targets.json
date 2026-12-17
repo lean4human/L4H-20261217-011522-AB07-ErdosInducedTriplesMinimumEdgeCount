@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-011522-AB07-ErdosInducedTriplesMinimumEdgeCount",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "24dee6633db5376d595dd74c9c21f30dc8246b970728d1bb0809cfe4f5695884",
+      "source": {
+        "revision": "3da933253126a2af6d058fae39d4855e7f18c941",
+        "path": "README.md",
+        "sha256": "aa4b49131432133669a74f91338f5efceb3499ac9a28d08101ace38ebe43e98f",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Tang and Ma, Erdős Problem 614 note, page 1, Section 2, Theorem 2.1. Erdős’s original problem is in Section 1, page 7 of Problems in Graph Theory from Memphis.",
+        "prior_credit": "Paul Erdős posed the general question. Quanyu Tang reports joint work with Ma. Their Theorem 2.1 applies Mantel’s theorem and the balanced complete bipartite graph to obtain and attain the edge bound."
+      },
+      "reading": {
+        "en": {
+          "statement": "Consider all graphs on $n$ vertices in which every set of three distinct vertices induces a subgraph with maximum degree at least $1$. The minimum number of edges among these graphs is\n\n$$\\binom{n}{2}-\\left\\lfloor\\frac{n^2}{4}\\right\\rfloor$$",
+          "title": "The minimum number of edges when every vertex triple spans an edge (Erdős Problem 614)",
+          "value": "The formalization checks both the sharp lower bound and a graph attaining it for the vertex-triple case of Erdős’s question."
+        },
+        "zh": {
+          "statement": "考虑 $n$ 点图，要求任取三个不同顶点，其诱导子图的最大度至少为 $1$。这些图的最少边数为\n\n$$\\binom{n}{2}-\\left\\lfloor\\frac{n^2}{4}\\right\\rfloor$$",
+          "title": "每组三个顶点之间至少有一条边时的最少边数（Erdős 第 614 题）",
+          "value": "形式化同时核查 Erdős 问题三点情形的最优边数下界，以及达到该下界的图是否存在。"
+        }
+      }
+    }
+  }
 }
